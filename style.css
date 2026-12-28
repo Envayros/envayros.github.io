@@ -1,0 +1,50 @@
+@font-face{font-family:Philosopher;src:url(fonts/Philosopher-Bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"Noto Sans";src:url(fonts/NotoSans.woff) format("woff");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#12100e;--panel:#1d1915;--ink:#f3ebdd;--soft:#c9bda9;--gold:#e1c491;--fire:#e8642c;--sea:#1f3b50}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Philosopher,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:23px}p{margin:0}
+a{color:var(--gold)}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.in{width:min(1200px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:0;z-index:2;background:#12100ef2}
+header .in{display:flex;align-items:center;gap:8px 26px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;font:700 23px Philosopher,serif;letter-spacing:.06em;text-decoration:none}
+header nav{display:flex;gap:4px 22px}header nav a,.lang{color:var(--ink);text-decoration:none;padding:10px 0}
+header a:hover,footer a:hover{color:var(--gold)}
+.hero{position:relative;display:grid;align-items:center;min-height:min(86vh,820px);background:#12100e url(img/hero.webp) 70% 0/cover}
+.hero .in{padding-block:64px}.hero div div{max-width:540px}
+h1{font-size:clamp(38px,5.6vw,64px);margin-bottom:20px}
+.hero p{font-size:19px;color:#e5dac8;max-width:480px}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:6px;background:var(--fire);color:#160b05;font-weight:700;text-decoration:none}
+.btn:hover{background:#f57c45}.btn.alt{background:#2b241ddd;color:var(--ink)}.btn.alt:hover{background:#40362c}
+section{padding-block:clamp(56px,8vw,104px)}
+.lead{color:var(--soft);max-width:640px;margin-top:14px}
+.rules{background:var(--panel)}
+.rules dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin:40px 0 0}
+dt{font:700 24px/1.2 Philosopher,serif;color:var(--gold);margin-bottom:10px}dd{margin:0;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:38px}
+.shots img{width:100%;aspect-ratio:9/15;object-fit:cover;border-radius:6px}
+.note{font-size:15px;color:var(--soft);margin-top:16px}
+.world{background:var(--sea);padding-bottom:0}.world .lead{color:#d5e1e6}
+.world>img{width:100%;margin-top:36px}
+.lands{background:var(--sea);padding-block:36px 72px}
+.lands ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin:0;padding:0;list-style:none}
+.lands h3{margin-bottom:6px}.lands p{color:#d5e1e6}
+.next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:38px}
+figure{margin:0}figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+figcaption{margin-top:14px;color:var(--soft)}figcaption h3{color:var(--ink);margin-bottom:4px}
+.test{background:var(--gold);color:#1c140a}.test .lead{color:#3b2c18}
+.test .btn{background:#1c140a;color:#f3ebdd}.test .btn:hover{background:#3b2c18}
+footer{padding-block:44px;color:var(--soft);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between}
+footer ul{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0;padding:0;list-style:none}
+footer a{display:inline-block;padding:8px 0;color:var(--ink)}
+.doc{padding-block:56px 80px}.doc .in{max-width:760px}.doc h1{font-size:clamp(34px,5vw,48px)}
+.doc h2{font-size:26px;margin:38px 0 10px}.doc p,.doc li{color:#ddd2c1}.doc p+p{margin-top:12px}.doc ul{padding-left:22px}
+@media(max-width:900px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.lands ul{grid-template-columns:repeat(2,minmax(0,1fr))}.rules dl{grid-template-columns:1fr;gap:26px}}
+@media(max-width:640px){header nav{display:none}.hero{background:linear-gradient(#12100e00 260px,#12100e 520px),url(img/hero-m.webp) 50% 0/max(100%,450px) auto no-repeat #12100e;align-items:start;min-height:0}.hero .in{padding-block:350px 48px}.next{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

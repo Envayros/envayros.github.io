@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Envayros — перевёрнутый шпиль</title>
+  <g fill="none" stroke="#91764c">
+    <path d="M90 244a166 166 0 0 1 154-154m24 0a166 166 0 0 1 154 154m0 24a166 166 0 0 1-154 154m-24 0a166 166 0 0 1-154-154" stroke-width="4"/>
+    <circle cx="256" cy="256" r="152" stroke-width="1.5" opacity=".58"/>
+  </g>
+  <g fill="#c0a472">
+    <polygon points="256,78 262,90 256,102 250,90"/>
+    <polygon points="256,410 262,422 256,434 250,422"/>
+    <polygon points="78,256 90,250 102,256 90,262"/>
+    <polygon points="410,256 422,250 434,256 422,262"/>
+  </g>
+  <polygon fill="#ead7ae" points="257,132 268,147 256,161 244,147"/>
+  <polygon fill="#e1c491" points="132,161 184,161 201,181 228,181 251,366 208,270 181,219 165,219 143,181 132,181"/>
+  <polygon fill="#a98452" points="380,161 328,161 311,181 284,181 261,366 304,270 331,219 347,219 369,181 380,181"/>
+  <polygon fill="#f3deb2" points="184,161 201,181 228,181 236,250 216,209"/>
+  <polygon fill="#d3ae75" points="328,161 311,181 284,181 276,250 296,209"/>
+  <polygon fill="#dec192" points="256,175 270,199 256,319 242,199"/>
+</svg>
